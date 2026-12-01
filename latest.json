@@ -1,6 +1,6 @@
 {
-  "version": "1.6.8",
-  "notes": "- **English meanings for Japanese titles**: song pages now show what each Japanese title means (892 titles, including puns and made-up words, which are marked). ⚙ Settings → Update fetches meanings for new songs.\n",
-  "apk": "apk/SdvxBookmark-1.6.8.apk",
+  "version": "1.6.9",
+  "notes": "- Level and radar sorting now ignore charts from versions you've hidden (the empty slots), so only the charts you can see decide the order.\n",
+  "apk": "apk/SdvxBookmark-1.6.9.apk",
   "size": 2327459
 }
