@@ -1,6 +1,6 @@
 {
-  "version": "1.6.1",
-  "notes": "- **Next visit plan**: the Next visit list shows how long your session takes, how many credits it needs and what it costs. Tap Settings on the card to set songs per credit, screen times and the price of a credit.\n- **Real song lengths from RemyWiki** for every song, including the right version on pages that list several (covers, remixes, game cuts). They're also shown on each song page, and ⟳ Update fetches new ones.\n- **New setting**: song start & finish screens (track start, track complete and loading), counted per song.\n- **Radar matches sdvxindex**: same scale (the hexagon edge is 100), axes split into quarters with tick marks, and a new label font.\n- Credits: thanks to Yoshi for testing and finding bugs, and to RemyWiki for song lengths.\n",
-  "apk": "apk/SdvxBookmark-1.6.1.apk",
+  "version": "1.6.2",
+  "notes": "- **Chart saving switch**: ⟳ → \"Save charts on this phone\". When it's off, charts load from the internet each time and use no storage. A new \"Delete saved charts\" button frees the space already used.\n- **Jacket viewer**: tap the jacket on a song page to see it full-screen (HD when available), then \"Save to gallery\" stores it in Pictures/SDVX Bookmark (Android 10+).\n",
+  "apk": "apk/SdvxBookmark-1.6.2.apk",
   "size": 2282281
 }
