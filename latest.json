@@ -1,6 +1,6 @@
 {
-  "version": "1.6.2",
-  "notes": "- **Chart saving switch**: ⟳ → \"Save charts on this phone\". When it's off, charts load from the internet each time and use no storage. A new \"Delete saved charts\" button frees the space already used.\n- **Jacket viewer**: tap the jacket on a song page to see it full-screen (HD when available), then \"Save to gallery\" stores it in Pictures/SDVX Bookmark (Android 10+).\n",
-  "apk": "apk/SdvxBookmark-1.6.2.apk",
-  "size": 2282281
+  "version": "1.6.3",
+  "notes": "- **Decimal level filter**: ☰ → Level now has exact levels (17.0, 17.5, 18.0–18.9, 19.0–19.9, 20.0–20.9) under the 01–20 buttons.\n- **Radar colours match sdvxindex**: blue at the centre, sky blue up to 100 and red above it, now with a smooth gradient at every level.\n- Levels 18 and up always show one decimal (18.0, 19.0, 20.0).\n",
+  "apk": "apk/SdvxBookmark-1.6.3.apk",
+  "size": 2298665
 }
