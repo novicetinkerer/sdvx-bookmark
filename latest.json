@@ -1,6 +1,6 @@
 {
-  "version": "1.6.3",
-  "notes": "- **Decimal level filter**: ☰ → Level now has exact levels (17.0, 17.5, 18.0–18.9, 19.0–19.9, 20.0–20.9) under the 01–20 buttons.\n- **Radar colours match sdvxindex**: blue at the centre, sky blue up to 100 and red above it, now with a smooth gradient at every level.\n- Levels 18 and up always show one decimal (18.0, 19.0, 20.0).\n",
-  "apk": "apk/SdvxBookmark-1.6.3.apk",
+  "version": "1.6.4",
+  "notes": "- The top-right button is now a ⚙ Settings gear (it was ⟳). The Update button and everything else live inside Settings, as before.\n",
+  "apk": "apk/SdvxBookmark-1.6.4.apk",
   "size": 2298665
 }
