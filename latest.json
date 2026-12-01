@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "notes": "- **More reliable updates**: if GitHub can't be reached, the app checks and downloads updates from the jsDelivr CDN or raw.githubusercontent.com instead. The update dialog shows which source it used.\n- Downloaded updates are checked to be a complete APK before installing, and errors list what failed for each source.\n",
-  "apk": "apk/SdvxBookmark-1.4.0.apk",
-  "size": 2212237
+  "version": "1.5.0",
+  "notes": "- The app is now signed with its own release key instead of a test key, which should make Google Play Protect less likely to flag it. Updating keeps all your bookmarks, Next visit list and saved charts.\n- Release notes in the update dialog are easier to read.\n",
+  "apk": "apk/SdvxBookmark-1.5.0.apk",
+  "size": 2224816
 }
