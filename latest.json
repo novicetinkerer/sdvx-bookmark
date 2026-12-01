@@ -1,6 +1,6 @@
 {
-  "version": "1.5.3",
-  "notes": "- **More reliable update check**: when GitHub can't be reached, the app asks both backup mirrors and uses whichever has the newer version, so a mirror's outdated copy can't hide an update.\n",
-  "apk": "apk/SdvxBookmark-1.5.3.apk",
-  "size": 2224816
+  "version": "1.6.0",
+  "notes": "- **Next visit plan**: the Next visit list shows how long your session takes, how many credits it needs, and the cost. Song lengths come from saved charts; tap Settings on the card to set songs per credit, screen times and the price of a credit.\n- **Radar matches sdvxindex**: same scale (the hexagon edge is 100), axes split into quarters with tick marks, and a new label font.\n- Song lengths show next to each song in the Next visit list.\n- Credits: thanks to Yoshi for testing and finding bugs.\n",
+  "apk": "apk/SdvxBookmark-1.6.0.apk",
+  "size": 2274024
 }
