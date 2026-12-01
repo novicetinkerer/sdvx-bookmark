@@ -1,6 +1,6 @@
 {
-  "version": "1.5.2",
-  "notes": "- **Chart scroll bar**: drag the bar on the right side of a chart to jump anywhere (top = end of the song). It follows along as you scroll.\n- **Zoom out further**: pinch out until the whole chart fits on screen.\n- **Filter panel** remembers which sections you opened or closed.\n- **sdvx.in links are more reliable**: list downloads retry on slow connections, links you already had are never lost, and missing links are repaired automatically.\n",
-  "apk": "apk/SdvxBookmark-1.5.2.apk",
+  "version": "1.5.3",
+  "notes": "- **More reliable update check**: when GitHub can't be reached, the app asks both backup mirrors and uses whichever has the newer version, so a mirror's outdated copy can't hide an update.\n",
+  "apk": "apk/SdvxBookmark-1.5.3.apk",
   "size": 2224816
 }
