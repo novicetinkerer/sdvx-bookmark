@@ -1,6 +1,6 @@
 {
-  "version": "1.6.6",
-  "notes": "- **Next visit plan follows your filters**: it only counts the songs currently shown, and says how many list songs are hidden.\n- **Cleaner sdvxindex charts**: the PUC score/chain markers (e.g. \"1705974 / 434\") are no longer drawn. Saved sdvxindex charts rebuild without them when you open them.\n",
-  "apk": "apk/SdvxBookmark-1.6.6.apk",
-  "size": 2298665
+  "version": "1.6.7",
+  "notes": "- New app icon: a glowing lime-green triangle on the speaker disc from the level icons.\n",
+  "apk": "apk/SdvxBookmark-1.6.7.apk",
+  "size": 2298721
 }
