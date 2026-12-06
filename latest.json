@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "notes": "- **New songs show up again**: sdvxindex renamed its song file, and older versions kept loading the old one. Update fetches the current file now, including 「同じ夢を見ている」.\n- **Automatic song updates**: once a day on Wi-Fi, when you open the app, new songs and their jackets are added and you get a short \"new songs\" message. You can turn this off in ⚙ Settings.\n- Update now warns you if it can't find sdvxindex's song file, instead of silently using old data.\n",
-  "apk": "apk/SdvxBookmark-1.7.0.apk",
+  "version": "1.7.1",
+  "notes": "- **Pull to refresh**: pull down at the top of the song list to check for new songs. It fetches the song list, lengths and meanings, plus jackets for new songs only, and tells you what's new or that you're up to date. Works on Wi-Fi or mobile data.\n",
+  "apk": "apk/SdvxBookmark-1.7.1.apk",
   "size": 2327459
 }
