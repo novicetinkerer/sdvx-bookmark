@@ -1,6 +1,6 @@
 {
-  "version": "1.7.1",
-  "notes": "- **Pull to refresh**: pull down at the top of the song list to check for new songs. It fetches the song list, lengths and meanings, plus jackets for new songs only, and tells you what's new or that you're up to date. Works on Wi-Fi or mobile data.\n",
-  "apk": "apk/SdvxBookmark-1.7.1.apk",
-  "size": 2327459
+  "version": "1.7.2",
+  "notes": "- **Animated radar**: switching difficulty on a song page now makes the radar grow or shrink to its new shape, with the colours blending along the way. On Android 9 and older it still switches instantly.\n",
+  "apk": "apk/SdvxBookmark-1.7.2.apk",
+  "size": 2343843
 }
